@@ -1,3 +1,3 @@
 Welcome to the Kanonprojekt wiki!
 
-Whats up fuckers 
+![Class diagram](https://imgur.com/a/ied988N)
