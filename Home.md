@@ -2,6 +2,8 @@ Welcome to the Kanonprojekt wiki!
 
 [Class diagram](https://imgur.com/a/ied988N)
 
+[Paper prototype](https://youtu.be/Zz1P69ijzQk)
+
 [Burn down chart original](https://imgur.com/a/FjGLHIg)
 
 [Burn down chart efter første time](https://imgur.com/a/zdTZQHj)
