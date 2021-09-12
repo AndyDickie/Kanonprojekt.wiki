@@ -13,3 +13,5 @@ Welcome to the Kanonprojekt wiki!
 [Burn down chart efter tredje time](https://imgur.com/a/xbxA6ey)
 
 [Burn down chart efter fjerde time ](https://imgur.com/a/FWyBnu5)
+
+[Gennemgang af program ](https://www.youtube.com/watch?v=fl2iGovoWEA&ab_channel=Joha7809)
